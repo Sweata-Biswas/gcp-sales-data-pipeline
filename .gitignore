@@ -1,0 +1,16 @@
+# Credentials and secrets
+*.pem
+*.key
+.env
+*.env
+*service-account*.json
+
+# Raw data files
+*.csv
+*.xlsx
+
+# Temporary files
+*.log
+*.tmp
+__pycache__/
+*.pyc
